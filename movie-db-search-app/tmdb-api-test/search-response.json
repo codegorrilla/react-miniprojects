@@ -1,0 +1,410 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/yF1eOkaYvwiORauRCPWznV9xVvi.jpg",
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "id": 298618,
+      "title": "The Flash",
+      "original_language": "en",
+      "original_title": "The Flash",
+      "overview": "When his attempt to save his family inadvertently alters the future, Barry Allen becomes trapped in a reality in which General Zod has returned and there are no Super Heroes to turn to. In order to save the world that he is in and return to the future that he knows, Barry's only hope is to race for his life. But will making the ultimate sacrifice be enough to reset the universe?",
+      "popularity": 17.8914,
+      "poster_path": "/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+      "release_date": "2023-06-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.61,
+      "vote_count": 5197
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/urR4Qe66TojCNaRM2P2P6NLp7L3.jpg",
+      "genre_ids": [
+        28,
+        80,
+        878
+      ],
+      "id": 232842,
+      "title": "The Flash",
+      "original_language": "en",
+      "original_title": "The Flash",
+      "overview": "A laboratory accident endows a police scientist with the ability to move at superhuman speed which he uses to battle a menacing gang as a superhero.",
+      "popularity": 2.5258,
+      "poster_path": "/v0c45VGHU5qxcfveQIjzL8nJBUR.jpg",
+      "release_date": "1990-11-04",
+      "softcore": false,
+      "video": true,
+      "vote_average": 6.494,
+      "vote_count": 78
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/eugEjTlfllNOJyySa77exfJtxO.jpg",
+      "genre_ids": [
+        35,
+        18,
+        10402
+      ],
+      "id": 275601,
+      "title": "Ricki and the Flash",
+      "original_language": "en",
+      "original_title": "Ricki and the Flash",
+      "overview": "Meryl Streep stars as Ricki Rendazzo, a guitar heroine who made a world of mistakes as she followed her dreams of rock-and-roll stardom. Returning home, Ricki gets a shot at redemption and a chance to make things right as she faces the music with her family.",
+      "popularity": 5.1915,
+      "poster_path": "/y9hw9XSk8uVgLRfq3cweiAEJtU.jpg",
+      "release_date": "2015-07-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.778,
+      "vote_count": 746
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        35
+      ],
+      "id": 156416,
+      "title": "The Big Flash",
+      "original_language": "en",
+      "original_title": "The Big Flash",
+      "overview": "Would-be photographer Harry gets his big chance when a newspaper wants pictures of a prominent gangster and his girl. Harry and another photographer first visit the gangster's girl, and then wait at the scene of an expected robbery. But before they can get the pictures they want, they must first distract a policeman whose presence would otherwise deter the gangster from appearing.",
+      "popularity": 1.0474,
+      "poster_path": "/tqG6idxHwHzgnt6jZ4YP0fhuoWf.jpg",
+      "release_date": "1932-11-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.667,
+      "vote_count": 3
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        28,
+        80,
+        878,
+        18
+      ],
+      "id": 1401184,
+      "title": "The Flash",
+      "original_language": "it",
+      "original_title": "The Flash",
+      "overview": "After being struck by a lightning, scientist Barry Allen becomes The Flash, and while fighting villains, he has to resolve a mistery from his past.",
+      "popularity": 0.659,
+      "poster_path": "/k2rdLXKaH8frGFemHMmTDJVWTyG.jpg",
+      "release_date": "2022-10-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 10.0,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/d40KzMFHV3F8fBZE5XLfILGNgbW.jpg",
+      "genre_ids": [
+        37
+      ],
+      "id": 256317,
+      "title": "The Cherokee Flash",
+      "original_language": "en",
+      "original_title": "The Cherokee Flash",
+      "overview": "Lawyer Butler, wanting Jeff Carson's ranch, has the Sheriff and his gang frame the bank holdup on him. Then they kill a witness that could free Carson and blame the murder on his son Sunset. But Sunset escapes, frees his father, and then sets a trap to catch the real killers.",
+      "popularity": 1.2125,
+      "poster_path": "/ratgqCKW9orzTldeiiDdoAZsT06.jpg",
+      "release_date": "1945-12-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.0,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 894585,
+      "title": "The Flash",
+      "original_language": "en",
+      "original_title": "The Flash",
+      "overview": "Blind Carl Bauer is on the verge of regaining his sight. But in a moment of impulsive action tears off his bandages in order to save his daughter from a villain, ultimately losing his chance at vision forever.",
+      "popularity": 0.6296,
+      "poster_path": null,
+      "release_date": "1915-02-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.333,
+      "vote_count": 3
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wRBLfcI8Dt1xSflAq6Jypoq7cww.jpg",
+      "genre_ids": [
+        18,
+        80
+      ],
+      "id": 1425713,
+      "title": "The Green Flash",
+      "original_language": "en",
+      "original_title": "The Green Flash",
+      "overview": "When a runaway orphan encounters a hoodlum on-the-lamb in Coney Island, their chance encounter becomes a life changing event for them both.",
+      "popularity": 1.0313,
+      "poster_path": "/8UBoXfgxYlMUUT31GinSFO0ZxWm.jpg",
+      "release_date": "1988-10-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.0,
+      "vote_count": 1
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "id": 862566,
+      "title": "Flash Before the Bang",
+      "original_language": "en",
+      "original_title": "Flash Before the Bang",
+      "overview": "The coming-of-age drama tells the true story of an all-deaf high school track & field team from the Oregon School for the Deaf. The team overcame discrimination and adversity on their way to an unprecedented victory against much larger Oregon public schools—becoming the Oregon State Track & Field Champions in 1986.",
+      "popularity": 1.4708,
+      "poster_path": null,
+      "release_date": "",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5PzhmmEnR2Hhj7uS1U3SJyZ0cTQ.jpg",
+      "genre_ids": [
+        28,
+        80
+      ],
+      "id": 112728,
+      "title": "Flash and the Firecat",
+      "original_language": "en",
+      "original_title": "Flash and the Firecat",
+      "overview": "Gang of robbers use dune buggies for their big heist.",
+      "popularity": 1.0492,
+      "poster_path": "/lXazNc3aEifjo7mLyg1X2IpLGmP.jpg",
+      "release_date": "1975-05-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.5,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        35
+      ],
+      "id": 58442,
+      "title": "Chu Chu and the Philly Flash",
+      "original_language": "en",
+      "original_title": "Chu Chu and the Philly Flash",
+      "overview": "Flash used to be a talented baseball player, but he took to drinking and now he sells stolen watches in the streets. One day he meets Chu Chu, who, before falling into alcoholism like him, was a successful entertainer. Now she still dances, but in the streets, for no more than a cent or two. Luck seems to smile at them the day stolen government documents literally fall from the sky. They decide to return them to their legal owners, but instead of the expected reward money, all they get is a load of trouble.",
+      "popularity": 1.2468,
+      "poster_path": "/o6yDV6WBHFzWWWrhENgkCLioffP.jpg",
+      "release_date": "1981-08-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.167,
+      "vote_count": 6
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/n9PdUmcFyaeDdKAiinbXHdhIJHs.jpg",
+      "genre_ids": [
+        99
+      ],
+      "id": 1178489,
+      "title": "Making The Flash: Worlds Collide",
+      "original_language": "en",
+      "original_title": "Making The Flash: Worlds Collide",
+      "overview": "",
+      "popularity": 1.4788,
+      "poster_path": "/nstOiPB7XL1ann8Nkean9aQViah.jpg",
+      "release_date": "2023-08-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 3.8,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        35,
+        28,
+        878
+      ],
+      "id": 1158897,
+      "title": "The Hot Flash",
+      "original_language": "en",
+      "original_title": "The Hot Flash",
+      "overview": "Menopause turns a hot flashin' wallflower into a super-hot superhero.",
+      "popularity": 0.8064,
+      "poster_path": null,
+      "release_date": "2013-01-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        10751,
+        12,
+        18
+      ],
+      "id": 517694,
+      "title": "Flash, The Teenage Otter",
+      "original_language": "en",
+      "original_title": "Flash, The Teenage Otter",
+      "overview": "Created for Walt Disney Presents television series then expanded by popular demand into a full feature, Flash, the Teenage Otter follows one of Disney’s most beloved animal stars as he strikes out from his home at a Wisconsin wildlife sanctuary to see the wider world with all of its wonders and perils.",
+      "popularity": 0.8461,
+      "poster_path": "/gbjRG01VCBYE5nWiooDZrEL568W.jpg",
+      "release_date": "1961-04-30",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.0,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 940446,
+      "title": "A Flash in the Dark",
+      "original_language": "en",
+      "original_title": "A Flash in the Dark",
+      "overview": "Randall is a rich mine owner whose business affairs cause him to neglect his somewhat frivolous wife. There is a mutual friend whom Randall carelessly allows to entertain his wife. As a result, the friend pays more than natural attentions to the woman. The three visit one of Randall's mines. The wife and friend go down the mining shaft in a bucket. While they are yet underground, a quantity of dynamite explodes. The mine is filled with poisonous fumes.",
+      "popularity": 1.2584,
+      "poster_path": null,
+      "release_date": "1914-02-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        10751
+      ],
+      "id": 399971,
+      "title": "Flash the Sheepdog",
+      "original_language": "en",
+      "original_title": "Flash the Sheepdog",
+      "overview": "Tom, a city boy, has a slow adjustment to life on a sheep farm. The companionship of the dog Flash helps him to enjoy life in the beautiful countryside along the Scottish border with England.",
+      "popularity": 0.9268,
+      "poster_path": "/aIf0i4PCOMHRp8YdzV0rcU77jUG.jpg",
+      "release_date": "1966-01-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 9.0,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gGHjHezkPk6iY8fuGf2JsM7H4OL.jpg",
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10749,
+        878
+      ],
+      "id": 198102,
+      "title": "Cutie Honey Flash: The Movie",
+      "original_language": "ja",
+      "original_title": "キューティーハニーＦ（ﾌﾗｯｼｭ）",
+      "overview": "One night, a man carrying a briefcase is attacked by masked bandits. Cutey Honey narrowly saves him. The man's briefcase, an archaeologist, contains a strange chrysalis that he stole from the Panther Claw organization. This butterfly, originally from Mexico and extinct for 6,000 years, is according to legend a guardian angel, helping men reach paradise. The Panther Claw organization tries to recover the briefcase, but fails again... However, they manage to kidnap Cutey Honey's best friend. To save him, our heroine will accompany the archaeologist to Central America following in the footsteps of an ancient civilization, where she fights against insectoids and ends up in a forest full of bright green butterflies.",
+      "popularity": 1.2991,
+      "poster_path": "/rJNbiQX9fXaQLj4q2Irp3yrXTum.jpg",
+      "release_date": "1997-07-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.2,
+      "vote_count": 10
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/j0ENfyrOteQ5KNvEh3p5HRWW2hS.jpg",
+      "genre_ids": [
+        35,
+        878,
+        99
+      ],
+      "id": 1528863,
+      "title": "Auteurs: The Flash",
+      "original_language": "en",
+      "original_title": "Auteurs: The Flash",
+      "overview": "",
+      "popularity": 0.8077,
+      "poster_path": "/jIEGxLLdxV4BZanicLGOJOUo3KF.jpg",
+      "release_date": "2025-06-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0.0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/13fQj8fR1aFFjfmgEIQfVHL8oLQ.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 611003,
+      "title": "The Flash of Fate",
+      "original_language": "en",
+      "original_title": "The Flash of Fate",
+      "overview": "When his father commits suicide after being ruined by dishonest stockbroker Abner Hinman, Randolph Shorb resolves to gain revenge and rebuild his fortune by whatever means necessary.",
+      "popularity": 0.8237,
+      "poster_path": "/g0vnxdTpXTXXpP8VzM1MDA7XxHz.jpg",
+      "release_date": "1918-02-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 2.0,
+      "vote_count": 1
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/uZiQ4CIfbbNeJfX4IR44NrSk4Tc.jpg",
+      "genre_ids": [
+        99
+      ],
+      "id": 1242745,
+      "title": "The Green Flash",
+      "original_language": "en",
+      "original_title": "The Green Flash",
+      "overview": "In St. Pete Beach, FL, 70-year-old Steve Lamb knows everybody, and everybody knows Steve Lamb. As he pedals his memoir, “The Smuggler’s Ghost: When Marijuana Turned a Florida Teen Into a Millionaire Fugitive,” we learn how he garnered local fame decades ago—and how he intends to keep it.",
+      "popularity": 0.6936,
+      "poster_path": "/k9dkZgOtHgnv5NvogKfYSi6PYqc.jpg",
+      "release_date": "2023-06-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0.0,
+      "vote_count": 0
+    }
+  ],
+  "total_pages": 5,
+  "total_results": 99
+}

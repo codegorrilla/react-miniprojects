@@ -1,0 +1,23 @@
+info:
+  name: search-movie
+  type: http
+
+http:
+  method: GET
+  url: https://api.themoviedb.org/3/search/movie?query=the%20flash
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJmYjVjZWM5MjE2NzlhMzk0MTI2NzNmZDBjOGRhNDdiZSIsIm5iZiI6MTc4NzkxOTY3NC4wNjIsInN1YiI6IjZhOTE3ZDNhZDQwOWNmMmYxYTlmZjMxYyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.-aVaqC82Mut415dAbJy-3dBQfn6ImZF11d_HmE0-Uyw
+  params:
+    - name: query
+      value: the%20flash
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
