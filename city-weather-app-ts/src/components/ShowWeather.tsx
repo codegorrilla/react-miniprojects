@@ -62,49 +62,61 @@ export const ShowWeatherApp = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchCityWeather = async (cityName = "London") => {
-    setIsLoading(true);
-    setError(null);
-
-    try {
-      // 1.Geocode City name to lat/long
-      const geoRes = await fetch(
-        `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1`,
-      );
-
-      const geoData = (await geoRes.json()) as GeocodingResponse;
-
-      if (!geoData.results?.length) {
-        setError("City not found");
-        return;
-      }
-
-      const { latitude, longitude, name, country } = geoData.results[0];
-
-      // 2. Fetch current weather
-      const weatherRes = await fetch(
-        `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true`,
-      );
-
-      const weatherData = (await weatherRes.json()) as WeatherResponse;
-
-      setWeather({
-        city: `${name}, ${country}`,
-        temp: weatherData.current_weather.temperature,
-        wind: weatherData.current_weather.windspeed,
-        code: weatherData.current_weather.weathercode,
-      });
-    } catch (error) {
-      setError(
-        error instanceof Error ? error.message : "Failed to fetch weather",
-      );
-    } finally {
-      setIsLoading(false);
-    }
-  };
-
   useEffect(() => {
+    let isCancelled = false;
+
+    const fetchCityWeather = async (cityName = "London") => {
+      setIsLoading(true);
+      setError(null);
+
+      try {
+        // 1.Geocode City name to lat/long
+        const geoRes = await fetch(
+          `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1`,
+        );
+
+        const geoData = (await geoRes.json()) as GeocodingResponse;
+
+        if (!geoData.results?.length) {
+          if (!isCancelled) {
+            setError("City not found");
+            setIsLoading(false);
+          }
+          return;
+        }
+
+        const { latitude, longitude, name, country } = geoData.results[0];
+
+        // 2. Fetch current weather
+        const weatherRes = await fetch(
+          `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true`,
+        );
+
+        const weatherData = (await weatherRes.json()) as WeatherResponse;
+
+        if (!isCancelled) {
+          setWeather({
+            city: `${name}, ${country}`,
+            temp: weatherData.current_weather.temperature,
+            wind: weatherData.current_weather.windspeed,
+            code: weatherData.current_weather.weathercode,
+          });
+        }
+      } catch (error) {
+        if (!isCancelled) {
+          setError(
+            error instanceof Error ? error.message : "Failed to fetch weather",
+          );
+          setIsLoading(false);
+        }
+      }
+    };
+
     fetchCityWeather("Kolkata");
+
+    return () => {
+      isCancelled = true;
+    };
   }, []);
 
   if (isLoading) return <div>Loading weather...</div>;
