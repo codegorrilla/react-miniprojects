@@ -1,26 +1,70 @@
 import { useEffect, useState } from "react";
 
+interface WeatherInfo {
+  label: string;
+  icon: string;
+}
+
 //Maps WMO codes to simple weather description and emoji
-const getWeatherInfo = (code: number) => {
+const getWeatherInfo = (code: number): WeatherInfo => {
   if (code === 0) return { label: "Clear sky", icon: "☀️" };
   if (code >= 1 && code <= 3) return { label: "Partly cloudy", icon: "⛅" };
+  if (code >= 45 && code <= 48) return { label: "Fog", icon: "🌫️" };
   if (code >= 51 && code <= 67) return { label: "Rain", icon: "🌧️" };
   if (code >= 71 && code <= 77) return { label: "Snow", icon: "❄️" };
+  if (code >= 80 && code <= 82) return { label: "Rain showers", icon: "🌦️" };
+  if (code >= 95 && code <= 99) return { label: "Thunderstorm", icon: "⛈️" };
+
+  return { label: "Unknown", icon: "❓" };
 };
 
-type Weather = {
+export interface Weather {
   city: string;
-  temp: string;
-  wind: string;
+  temp: number;
+  wind: number;
   code: number;
-};
+}
+
+//Geocoding API response
+export interface GeocodingResult {
+  id: number;
+  name: string;
+  latitude: number;
+  longitude: number;
+  country: string;
+  country_code?: string;
+  timezone?: string;
+}
+
+export interface GeocodingResponse {
+  results?: GeocodingResult[];
+  generationtime_ms?: number;
+}
+
+//Weather forecast API response
+export interface CurrentWeather {
+  temperature: number;
+  windspeed: number;
+  winddirection: number;
+  weathercode: number;
+  is_day: number;
+  time: string;
+}
+
+export interface WeatherResponse {
+  latitude: number;
+  longitude: number;
+  current_weather: CurrentWeather;
+}
 
 export const ShowWeatherApp = () => {
   const [weather, setWeather] = useState<Weather | null>(null);
   const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   const fetchCityWeather = async (cityName = "London") => {
     setIsLoading(true);
+    setError(null);
 
     try {
       // 1.Geocode City name to lat/long
@@ -28,9 +72,12 @@ export const ShowWeatherApp = () => {
         `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1`,
       );
 
-      const geoData = await geoRes.json();
+      const geoData = (await geoRes.json()) as GeocodingResponse;
 
-      if (!geoData.results?.length) return;
+      if (!geoData.results?.length) {
+        setError("City not found");
+        return;
+      }
 
       const { latitude, longitude, name, country } = geoData.results[0];
 
@@ -39,7 +86,7 @@ export const ShowWeatherApp = () => {
         `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true`,
       );
 
-      const weatherData = await weatherRes.json();
+      const weatherData = (await weatherRes.json()) as WeatherResponse;
 
       setWeather({
         city: `${name}, ${country}`,
@@ -48,7 +95,9 @@ export const ShowWeatherApp = () => {
         code: weatherData.current_weather.weathercode,
       });
     } catch (error) {
-      console.error("Failed to fetch weather", error);
+      setError(
+        error instanceof Error ? error.message : "Failed to fetch weather",
+      );
     } finally {
       setIsLoading(false);
     }
@@ -59,15 +108,19 @@ export const ShowWeatherApp = () => {
   }, []);
 
   if (isLoading) return <div>Loading weather...</div>;
+  if (error) return <div>Error: {error}</div>;
+  if (!weather) return <div>No weather data available.</div>;
 
-  const info = weather ? getWeatherInfo(weather.code) : undefined;
+  const info = getWeatherInfo(weather.code);
 
   return (
     <div style={{ padding: "20px", fontFamily: "sans-serif" }}>
-      <h2>{weather?.city}</h2>
-      <h1>{weather?.temp}</h1>
-      <p>Condition: {info?.label}</p>
-      <p>Wind speed: {weather?.wind}km/h</p>
+      <h2>{weather.city}</h2>
+      <h1>
+        {weather.temp}°C {info.icon}
+      </h1>
+      <p>Condition: {info.label}</p>
+      <p>Wind speed: {weather.wind}km/h</p>
     </div>
   );
 };
